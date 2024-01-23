@@ -1,1 +1,1 @@
-![UML Sequence Diagram Anxiety Ally V1](https://github.com/AnxietyAlly/frontend/assets/112655541/db5c0087-ff1e-483d-85bb-034bdfdfe38e)
+![UML Sequence Diagram Anxiety Ally V2](https://github.com/AnxietyAlly/frontend/assets/112655541/63e27e42-6b6c-4d10-85b0-14f707157a4e)
