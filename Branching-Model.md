@@ -1,1 +1,1 @@
-![A branching model](file:///C:/Users/boeke/Downloads/04%20Hotfix%20branches.svg)
+![04 Hotfix branches](https://github.com/AnxietyAlly/frontend/assets/112655541/3ee9b9f0-077e-4851-ae69-8e849a9fced7)
