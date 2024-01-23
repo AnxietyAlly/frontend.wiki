@@ -1,0 +1,1 @@
+![A branching model](file:///C:/Users/boeke/Downloads/04%20Hotfix%20branches.svg)
