@@ -1,6 +1,8 @@
 # Gitflow model (huidig)
 ![04 Hotfix branches](https://github.com/AnxietyAlly/frontend/assets/112655541/3ee9b9f0-077e-4851-ae69-8e849a9fced7)
 
+Wij hebben Gitflow als branching model. Met Gitflow heb je een main branch, een develop branch, feature branches en release branches. Deze verschillende branches zorgen voor structuur en dat de main branch alleen wordt gebruikt als releases helemaal af zijn. Gitflow zorgt er ook voor dat je meerdere releases kan hebben.
+
 # Branching models en workflows die we niet hebben gebruikt
 
 ## GitHub flow model
