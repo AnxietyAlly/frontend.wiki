@@ -21,4 +21,4 @@ GitLab flow is een mix tussen GitHub flow en Gitflow. Het heeft een main branch 
 
 ![Trunk Based Development](https://github.com/AnxietyAlly/frontend/assets/112655541/6b2d619c-15b8-4f76-bdd4-4643349a8d28)
 
-Bij trunk based development heb je eigenlijk 1 main branch en verschillende release branches. Commits horen direct naar de main branch te worden gepusht, niet eens via pull requests. Omdat dit binnen een team veel verwarring en merge conflicten kan veroorzaken, tenzij het team erg ervaren is, hebben we niet voor dit model gekozen.
+Bij trunk based development heb je eigenlijk 1 main branch en verschillende release branches. Commits horen direct naar de main branch te worden gepusht, of vanaf heel kort-levende feature branches worden gemerged. Omdat dit binnen een team veel verwarring en merge conflicten kan veroorzaken, tenzij het team erg ervaren is, hebben we niet voor dit model gekozen.
